@@ -8,7 +8,7 @@ Most of my work is in **Go**: event-driven microservices, GraphQL / REST / gRPC 
 
 Ranked **#1 in Malaysia** 🏆 for all GitHub contributions (public and private) on [committers.top](https://committers.top/malaysia_private#MuhammadLuqman-99), with 18,957 contributions in the past year (December 2026).
 
-<a href="https://user-badge.committers.top/malaysia_private/MuhammadLuqman-99"><img src="https://user-badge.committers.top/malaysia_private/MuhammadLuqman-99.svg" alt="committers.top rank in Malaysia" /></a> <a href="https://www.linkedin.com/in/muhammad-luqman-b894a4337"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:muhammadluqmanjobs@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="Muhammad%20Luqman%20Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-334155?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+<a href="https://www.linkedin.com/in/muhammad-luqman-b894a4337"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:muhammadluqmanjobs@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="Muhammad%20Luqman%20Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-334155?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume" /></a>
 
 ### Core Skills
 
